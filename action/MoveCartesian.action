@@ -2,4 +2,11 @@ geometry_msgs/PoseStamped goal
 ---
 bool success
 ---
+# planning | executing | stopping
 string status
+# Time based (elapsed / planned trajectory duration), not measured joint progress.
+# All zero while planning.
+float64 progress
+float64 elapsed_sec
+float64 remaining_sec
+float64 planned_duration_sec

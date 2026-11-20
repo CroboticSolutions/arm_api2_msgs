@@ -1,4 +1,9 @@
-# Set path constraints for next plan. Use current joint position if position is NaN.
+# Path constraints for all following motion planning (plan(), Cartesian paths and
+# tasks) until arm/clear_path_constraints. Pilz is skipped while constraints are set
+# (it does not enforce them).
 moveit_msgs/JointConstraint[] joint_constraints
+moveit_msgs/OrientationConstraint[] orientation_constraints
+moveit_msgs/PositionConstraint[] position_constraints
 ---
 bool success
+string message

@@ -1,0 +1,10 @@
+# Attach a collision object to the robot (moves it from the world into the robot state).
+# object_id names an existing world object; when object.id is set, that object is
+# added first (shapes in object.header.frame_id) and then attached.
+string object_id
+moveit_msgs/CollisionObject object
+string link                       # "" = end-effector link
+string[] touch_links              # allowed contacts; "" = robot.attach_touch_links, else [link]
+---
+bool success
+string message

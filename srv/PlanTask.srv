@@ -1,0 +1,12 @@
+# Plan a whole task without moving the robot. A successful plan is stored and can be
+# executed later by id (arm/execute_plan), e.g. after the GUI showed the preview.
+TaskStep[] steps
+---
+bool success
+string plan_id
+int32 failed_step                 # -1 when success
+string error_code                 # PLAN_NOT_FOUND, PARTIAL_PATH, INVALID_STEP, NO_IK, ...
+string message
+TaskSegment[] segments
+moveit_msgs/RobotState start_state
+float64 planned_duration_sec

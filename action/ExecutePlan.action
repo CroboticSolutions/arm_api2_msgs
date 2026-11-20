@@ -1,0 +1,15 @@
+# Execute a plan stored by arm/plan. Refused when the robot moved since planning
+# (start state outside plans.start_tolerance_rad) or the plan expired.
+string plan_id
+---
+bool success
+string error_code
+string message
+int32 failed_step                 # -1 when success
+---
+string status                     # executing | waiting | gripper | attach | ...
+int32 current_step
+int32 total_steps
+string current_step_name
+float64 step_progress             # 0..1
+float64 progress                  # 0..1 over the whole plan (time-weighted)

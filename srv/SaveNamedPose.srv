@@ -1,0 +1,8 @@
+# Save a named joint pose (persistent file, see robot.named_poses_file).
+# Empty joint_state = the current joint positions.
+string name
+sensor_msgs/JointState joint_state
+bool overwrite
+---
+bool success
+string message

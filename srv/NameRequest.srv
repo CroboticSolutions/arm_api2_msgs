@@ -1,0 +1,5 @@
+# Generic request by name/id (delete named pose, remove collision object, ...).
+string name
+---
+bool success
+string message

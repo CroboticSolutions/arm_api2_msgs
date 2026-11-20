@@ -1,0 +1,11 @@
+string name
+---
+bool success
+string error_code
+string message
+---
+string status
+float64 progress
+float64 elapsed_sec
+float64 remaining_sec
+float64 planned_duration_sec

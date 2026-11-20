@@ -1,0 +1,4 @@
+---
+string[] world_ids
+string[] attached_ids
+string[] attached_links

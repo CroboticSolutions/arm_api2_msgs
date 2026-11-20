@@ -1,0 +1,4 @@
+---
+string[] names
+string[] sources                  # saved | config | srdf
+sensor_msgs/JointState[] joint_states

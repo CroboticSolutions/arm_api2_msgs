@@ -1,0 +1,7 @@
+# Detach an attached object (empty object_id = all). It stays in the world where it
+# is, unless remove_from_scene.
+string object_id
+bool remove_from_scene
+---
+bool success
+string message

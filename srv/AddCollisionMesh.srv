@@ -1,0 +1,8 @@
+# Add a mesh (STL/DAE/OBJ) from file:// , package:// or an absolute path.
+string id
+string mesh_path
+float64 scale                     # 0 = 1.0 (use 0.001 for meshes in mm)
+geometry_msgs/PoseStamped pose    # empty frame = planning frame
+---
+bool success
+string message

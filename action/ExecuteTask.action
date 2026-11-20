@@ -1,0 +1,16 @@
+# Plan the whole task first; the robot moves only when every step was planned.
+# A failed plan reports the step index and the reason and nothing moves.
+TaskStep[] steps
+---
+bool success
+string plan_id
+string error_code
+string message
+int32 failed_step                 # -1 when success
+---
+string status                     # planning | executing | waiting | gripper | ...
+int32 current_step
+int32 total_steps
+string current_step_name
+float64 step_progress
+float64 progress
